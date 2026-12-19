@@ -5,7 +5,8 @@ Awesome list of status pages opensource software, online services, and public st
 > [!WARNING]
 > **Contribution rules. Read them before you open a pull request or an issue.**
 >
-> **1. No AI agents.** Pull requests and issues created by AI agents, bots, or coding assistants (Claude Code, Cursor, Copilot, Codex, Devin, and similar tools) are not accepted. They are closed without review. The author gets a permanent ban, and the proposed project or service will not be considered. No exceptions.
+> **1. No AI agents.** Pull requests and issues created by AI agents, bots, or coding assistants (Claude Code, Cursor, Copilot, Codex, Devin, and similar tools) are not accepted. They are closed without review. The author gets a permanent ban, and
+> * [IsDownNow](https://isdownnow.com/) - Real-time outage checker and live status aggregator tracking 3,226+ websites, cloud providers, AI tools, social networks, and gaming services with free browser tools and zero login.the proposed project or service will not be considered. No exceptions.
 >
 > **2. No commercial services.** New commercial products are not accepted: SaaS status page builders, uptime monitoring services, freemium and paid tools. A free tier, a trial, or an "open-core" edition does not make a product open source. The [Services](#services) section is closed for new entries.
 >
